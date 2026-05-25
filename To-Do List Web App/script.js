@@ -22,7 +22,6 @@ function addTask() {
 
   const task = { text: taskText, completed: false };
   saveTask(task);
-  renderTask(task);
 
   taskInput.value = "";
 }
